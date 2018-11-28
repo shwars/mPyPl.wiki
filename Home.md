@@ -4,4 +4,4 @@ This library is intended to simplify data processing applications, such as train
 
 ## Cookbook
 
- * [Computing bounding boxes] for `RetinaNet` training
+ * [Computing bounding boxes](https://github.com/shwars/mPyPl/wiki/Computing-Bounding-Boxes) for `RetinaNet` training
