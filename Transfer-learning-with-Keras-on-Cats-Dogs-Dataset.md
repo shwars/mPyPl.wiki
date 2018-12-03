@@ -4,7 +4,7 @@ This example shows training Keras NN to classify cats and dogs.
 The approach is inspired by [this classical article](https://blog.keras.io/building-powerful-image-classification-models-using-very-little-data.html).
 Dataset should be taken [from Kaggle](https://www.kaggle.com/tongpython/cat-and-dog)
 
-This sample assumes the following directory structure under `base_dir`, as well as [standard imports](StandardImports):
+This sample assumes the following directory structure under `base_dir`, as well as [standard imports](Standard-Imports):
 ```
 # - training_set
 #    + cats
@@ -49,3 +49,4 @@ Let's make sure that it is working. In the code sample below, we take 2 images f
 | mp.select_field('image')
 | pexec(functools.partial(mpui.show_images,cols=2)))
 ```
+
